@@ -73,8 +73,10 @@ Before-image files are never deleted automatically.
 
 ## Scheduling
 
-Use `--apply --yes` from cron/launchd with an env file, and review the CSV/log afterwards.
-The tool exits 0 even if some computers fail, so check `apply_result`.
+Run unattended with `--apply --yes` (or report-only without them) from cron, systemd, launchd or
+Windows Task Scheduler. Step-by-step examples for **macOS, Linux and Windows** are in
+[docs/scheduling.md](docs/scheduling.md). The tool exits 0 even if some computers fail, so check the
+`apply_result` column and the log after each run.
 
 ## Status and caveats
 
