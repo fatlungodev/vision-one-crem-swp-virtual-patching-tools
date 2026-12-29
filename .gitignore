@@ -1,0 +1,13 @@
+# Secrets
+.env
+*.env
+
+# Tool output (contains host names / IPs)
+reports/
+logs/
+crem_ips_before_*.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
